@@ -128,7 +128,7 @@ SQLite-powered persistent watchlist system.
 
 Download or watch the complete project demo here:
 
-[▶️ Watch Demo Video](demo/outputvideo-stocks.mp4)
+[▶️ Watch Demo Video](https://drive.google.com/file/d/14CvIGycxPAzPvn0O_Tyz27V62ElKi8WV/view?usp=sharing)
 
 ---
 
